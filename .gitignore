@@ -219,5 +219,79 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.local
+*.secret
+*.secrets
+*.apikey
+*.apisecret
+*_keys
+*_secrets
+*_tokens
+secrets/
+.secrets/
+credentials.json
+serviceAccountKey.json
+config/secrets.*
+
+# ==========================================
+# CRYPTOGRAPHIC KEYS & CERTIFICATES
+# ==========================================
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.csr
+*.der
+*.jks
+*.keystore
+*.gpg
+*.pgp
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+.ssh/
+authorized_keys
+known_hosts
+
+# ==========================================
+# CLOUD & INFRASTRUCTURE CREDENTIALS
+# ==========================================
+.aws/
+.azure/
+.gcloud/
+.gcp/
+kubeconfig
+.kube/
+.docker/config.json
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# ==========================================
+# LOCAL DATABASES & LOGS (OFTEN LEAK TOKENS)
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.log
+logs/
+
+
 # Streamlit
 .streamlit/secrets.toml
